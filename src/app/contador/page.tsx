@@ -1,7 +1,7 @@
 'use client'
 
 import Pagina from "@/components/Pagina";
-import { IconAlertCircle, IconAlertCircleFilled, IconArrowDown, IconArrowUp, IconLayersSubtract, IconPlus, IconTextDecrease, IconTrafficCone } from "@tabler/icons-react";
+import { IconAlertCircle, IconArrowDown, IconArrowUp } from "@tabler/icons-react";
 import { useState } from "react";
 
 export default function Contador() {
