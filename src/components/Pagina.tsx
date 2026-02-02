@@ -1,7 +1,7 @@
 import Cabecalho from "@/components/Cabecalho";
 import Conteudo from "@/components/Conteudo";
 import Rodape from "@/components/Rodape";
-import { IconBuilding, IconCode, IconHome, IconNumber } from "@tabler/icons-react";
+import { IconArrowDown, IconArrowUp, IconBuilding, IconCode, IconHome, IconNumber } from "@tabler/icons-react";
 import AreaLateral from "./AreaLateral";
 import LinkMenu from "./LinkMenu";
 import Logo from "./Logo";
@@ -35,6 +35,10 @@ export default function Pagina(props: PaginaProps) {
                 <Menu title="Estados">
                     <LinkMenu title='Contador' link="/contador" icon={<IconCode size={22}/>} />
                     <LinkMenu title='Calculadora' link="/calculadora" icon={<IconNumber size={22}/>} />
+                </Menu>
+                <Menu title="Comunicação">
+                    <LinkMenu title='Direta' link='/comunicacao/direta' icon={<IconArrowDown size={22}/>}/>
+                    <LinkMenu title='Indireta' link="/comunicacao/indireta" icon={<IconArrowUp size={22}/>} />
                 </Menu>
             </AreaLateral>
             <div className="flex-1 flex flex-col">

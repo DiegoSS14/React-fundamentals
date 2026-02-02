@@ -120,13 +120,7 @@ export default function Calculadora() {
                     <button
                         onClick={calculate}
                         className={`
-                        bg-amber-600
-                        flex items-center justify-center
-                        w-full h-14 px-6 rounded-md
-                        text-[20px] font-semibold
-                        transition-all duration-500
-                        hover:bg-amber-700
-                        hover:scale-102
+                        defaultbutton
                     `}
                     >Calcular</button>
                 </section>

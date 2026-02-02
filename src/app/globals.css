@@ -32,3 +32,14 @@ body {
 .incrementbutton {
   @apply p-4 bg-blue-500 rounded-lg cursor-pointer transition-all hover:bg-blue-700 hover:translate-y-1;
 }
+
+.defaultbutton {
+  @apply bg-amber-600
+  flex items-center justify-center
+  w-full h-14 px-6 rounded-md
+  text-[20px] font-semibold
+  transition-all duration-500
+  hover:bg-amber-700
+  hover:scale-102
+  cursor-pointer
+}
